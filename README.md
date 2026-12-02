@@ -3,6 +3,8 @@ Repository for *Optimizing Athletic Performance via Wearable Health Data*, devel
 
 Feel free to take a look around! 
 
+Watch our presentation [here](https://drive.google.com/file/d/1i4XbtKUA5vf36ZtkyAc6FdODc2tE-7So/view?usp=sharing)
+
 ## Guide
 `docs`: Contains planning docs and our Project Proposal.
 
